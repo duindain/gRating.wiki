@@ -61,11 +61,11 @@ Properties with their default values
 
 Properties can be overridden when initilizing the gRating plugin
 
-`$(".rating").grating({`
-      `callback: function(owner, value)`
-      `{`
-        `console.log("Callback from "+owner.attr("id")+" with value "+value);`
-      `},`
-      `character: "fa-ambulance",`
-      `ratingCss: {color: "#5D6D7E"}`
-`});`
+    $(".rating").grating({
+      callback: function(owner, value)
+      {
+        console.log("Callback from "+owner.attr("id")+" with value "+value);
+      },
+      character: "fa-ambulance",
+      ratingCss: {color: "#5D6D7E"}
+    });
