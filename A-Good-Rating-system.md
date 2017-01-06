@@ -26,7 +26,10 @@ Ratings are character based so you can use any character, html element or Font A
 
 Methods
 * enable(true|false) - Set the collection of ratings to enabled or disabled
+`$(".rating").grating().enable(true);`
+
 * val(index) - Get the collection of ratings current value or a single value, pass in an optional index to get an    individual value from a collection
+`$(".rating").grating().val();`
 
 Properties with their default values
 * enabled: true, //Initial enabled or disabled state of the rating
@@ -55,3 +58,13 @@ Properties with their default values
    * transform: "rotateX(0deg)",
    * textShadow: "0 0 30px #ffc"
    * }
+
+Properties can be overridden when initilizing the gRating plugin
+`$(".rating").grating({`
+      `callback: function(owner, value)`
+      `{`
+        `console.log("Callback from "+owner.attr("id")+" with value "+value);`
+      `},`
+      `character: "fa-ambulance",`
+      `ratingCss: {color: "#5D6D7E"}`
+`});`
