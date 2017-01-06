@@ -60,6 +60,7 @@ Properties with their default values
    * }
 
 Properties can be overridden when initilizing the gRating plugin
+
 `$(".rating").grating({`
       `callback: function(owner, value)`
       `{`
