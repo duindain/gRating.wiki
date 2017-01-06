@@ -80,13 +80,18 @@ Properties with their default values
 Properties can be overridden when initilizing the gRating plugin
 
     $(".rating").grating({
-      callback: function(owner, value)
-      {
-        //Owner is the rating div from our earlier example it doesn't have an id value but we could easily add one to identify the purpose of the rating
-        console.log("Callback from "+owner.attr("id")+" with value "+value);
-      },
       //Font awesome icon code is all that's needed to have them injected
       character: "fa-ambulance",
       //Change the rating css color to a more appropriate example for out page design
       ratingCss: {color: "#5D6D7E"}
+    });
+
+You can add a callback function to the plugin by passing it in on initialization, this will get called when a click event is detected on the rating. It passes back the rating object and the new value for the rating.
+
+    $(".rating").grating({
+      callback: function(owner, value)
+      {
+        //Owner is the rating div from our earlier example it doesn't have an id value but we could easily add one to    identify the purpose of the rating
+        console.log("Callback from "+owner.attr("id")+" with value "+value);
+      }
     });
