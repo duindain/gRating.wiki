@@ -26,4 +26,32 @@ Ratings are character based so you can use any character, html element or Font A
 
 Methods
 * enable(true|false) - Set the collection of ratings to enabled or disabled
-* val() - Get the collection of ratings current value or a single value
+* val(index) - Get the collection of ratings current value or a single value, pass in an optional index to get an    individual value from a collection
+
+Properties with their default values
+* enabled: true, //Initial enabled or disabled state of the rating
+* allowDeselect: true, //Indicates whether to allow select the same rating value twice to toggle off the rating
+* character: "&#9733;", //Default character to use i.e. ASCII Star, can be font-awesome fa codes i.e. fa-ambulance
+* elementType: "span", //Content type that gets injected as individual rating items
+* elementCount: 5, //How many rating objects to display
+* clickLimit: 0, //Whether to limit the number of clicks or not, a value of 0 enables no limit
+* defaultValue: 0, //Initial rating value
+* callback: null, //Placeholder for callback function called onclick events for when a rating is changed
+      ratingCss: { //Normal css settings for rating objects
+        fontSize: "50px",
+        color: "#fff",//For dark pages
+        opacity: ".5",
+        cursor: "pointer",
+        padding: "0 10px",
+        transition: "all 150ms",
+        display: "inline-block",
+        transform: "rotateX(45deg)",
+        transformOrigin: "center bottom",
+        textShadow: "none"
+      },
+      ratingHoverCss: {//Hover settings for rating objects
+        color: "#ff0",
+        opacity: "1",
+        transform: "rotateX(0deg)",
+        textShadow: "0 0 30px #ffc"
+      }
