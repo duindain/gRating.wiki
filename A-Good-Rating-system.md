@@ -37,11 +37,11 @@ Properties with their default values
 * clickLimit: 0, //Whether to limit the number of clicks or not, a value of 0 enables no limit
 * defaultValue: 0, //Initial rating value
 * callback: null, //Placeholder for callback function called onclick events for when a rating is changed
-      ratingCss: { //Normal css settings for rating objects
-        fontSize: "50px",
-        color: "#fff",//For dark pages
-        opacity: ".5",
-        cursor: "pointer",
+* ratingCss: { //Normal css settings for rating objects
+   * fontSize: "50px",
+   * color: "#fff",//For dark pages
+   * opacity: ".5",
+   * cursor: "pointer",
         padding: "0 10px",
         transition: "all 150ms",
         display: "inline-block",
