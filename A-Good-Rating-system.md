@@ -18,11 +18,21 @@ Initialize the plugin for elements on the page you want to be gRated
 	
 That's it!
 
-The plugin supports chaining so you can use normal jQuery functions after initializing gRating
+The plugin supports chaining so you can use the result of the initialization operation in other jQuery calls
 
 You can get the current value, enable or disable, initialize many ratings on a page in one call
 
 Ratings are character based so you can use any character, html element or Font Awesome icon definitions
+
+You can provide data overrides in html to customize the rating, these values override plugin settings when present i.e.
+
+`<div class="rating" value="1" data-character="fa-ambulance" data-clickLimit="2" data-max="7" disabled></div>`
+
+This will create a rating with the following settings
+* An initial selected value of 1 
+* Using the Font-Awesome Ambulance icon
+* A click limit of 2 times
+* A state of disabled
 
 Methods
 * enable(true|false) - Set the collection of ratings to enabled or disabled
