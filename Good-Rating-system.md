@@ -22,4 +22,8 @@ The plugin supports chaining so you can use normal jQuery functions after initia
 
 You can get the current value, enable or disable, initialize many ratings on a page in one call
 
-Ratings are character based so you can use any letter character or html element the plugin also supports Font Awesome icon definitions
+Ratings are character based so you can use any character, html element or Font Awesome icon definitions
+
+Methods
+* enable(true|false) - Set the collection of ratings to enabled or disabled
+* val() - Get the collection of ratings current value or a single value
