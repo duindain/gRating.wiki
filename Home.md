@@ -8,15 +8,20 @@ Include the plugin
 
 `<script src="jQuery-gRating.min.js"></script>`
 
-Add html
+Add a html element for each rating needed
 
 `<div class="rating" value="3"></div>`
 
-Initilise the plugin for elements on the page you want to be gRated
+Initialize the plugin for elements on the page you want to be gRated
 
 `<script>`
     `$(".rating").grating();`
 `</script>`
 	
-Thats it!
+That's it!
 
+The plugin supports chaining so you can use normal jQuery functions after initializing gRating
+
+You can get the current value, enable or disable, initialize many ratings on a page in one call
+
+Ratings are character based so you can use any letter character or html element the plugin also supports Font Awesome icon definitions
