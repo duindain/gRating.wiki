@@ -34,6 +34,7 @@ Methods
 `$(".rating").grating().val();`
 
 Properties with their default values
+
     $.fn.grating = function(options) {
         /* Default plugin options */
         $.fn.grating.defaultOptions = {
