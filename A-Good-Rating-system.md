@@ -32,6 +32,7 @@ This will create a rating with the following settings
 * An initial selected value of 1 
 * Using the Font-Awesome Ambulance icon
 * A click limit of 2 times
+* A 7 element rating
 * A state of disabled
 
 Methods
