@@ -42,16 +42,16 @@ Properties with their default values
    * color: "#fff",//For dark pages
    * opacity: ".5",
    * cursor: "pointer",
-        padding: "0 10px",
-        transition: "all 150ms",
-        display: "inline-block",
-        transform: "rotateX(45deg)",
-        transformOrigin: "center bottom",
-        textShadow: "none"
-      },
-      ratingHoverCss: {//Hover settings for rating objects
-        color: "#ff0",
-        opacity: "1",
-        transform: "rotateX(0deg)",
-        textShadow: "0 0 30px #ffc"
-      }
+   * padding: "0 10px",
+   * transition: "all 150ms",
+   * display: "inline-block",
+   * transform: "rotateX(45deg)",
+   * transformOrigin: "center bottom",
+   * textShadow: "none"
+   * },
+* ratingHoverCss: {//Hover settings for rating objects
+   * color: "#ff0",
+   * opacity: "1",
+   * transform: "rotateX(0deg)",
+   * textShadow: "0 0 30px #ffc"
+   * }
