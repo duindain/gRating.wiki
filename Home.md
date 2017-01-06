@@ -1,4 +1,4 @@
-Simple jQuery plugin rating system
+## Simple jQuery plugin rating system
 
 This jQuery plugin creates beautiful simple rating systems with minimal html and JavaScript interaction.
 It is highly customizable if needed and integrates with font-awesome icons
