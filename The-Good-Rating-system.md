@@ -2,6 +2,8 @@ This jQuery plugin creates beautiful simple rating systems with minimal html and
 It is highly customizable if needed and integrates with font-awesome icons
 It requires jQuery any version 1.6+ for the use of the prop function
 
+## Using gRating
+
 Include the plugin
 
 `<script src="jQuery-gRating.min.js"></script>`
@@ -17,6 +19,20 @@ Initialize the plugin for elements on the page you want to be gRated
     </script>
 	
 That's it!
+
+## Getting Help
+
+There is an examples page at [http://lazinator.com/grating/](http://lazinator.com/grating/) which demonstrates the common use cases for gRating with the code shown to reproduce each feature.
+
+Visit the Blog about gRating at [http://lazinator.com/Articles/Duindain-gRating.php](http://lazinator.com/Articles/Duindain-gRating.php) and submit a comment.
+
+If you think you've found a bug in gRating, please write a reproducible test case and file a [Github](https://github.com/duindain/gRating/issues) issue.
+
+## Changelog
+
+To see a changelog with all PouchDB releases, check out the [Github releases page](https://github.com/duindain/gRating).
+
+## More details
 
 The plugin supports chaining so you can use the result of the initialization operation in other jQuery calls
 
@@ -34,7 +50,7 @@ This will create a rating with the following settings
 * A click limit of 2 times
 * 7 element's in the rating
 
-Methods
+### Methods
 * enable(true|false) - Set the collection of ratings to enabled or disabled
 
 `$(".rating").grating().enable(true);`
