@@ -30,7 +30,7 @@ If you think you've found a bug in gRating, please write a reproducible test cas
 
 ## Changelog
 
-To see a changelog with all PouchDB releases, check out the [Github releases page](https://github.com/duindain/gRating).
+To see a changelog with all PouchDB releases, check out the [Github releases page](https://github.com/duindain/gRating/releases).
 
 ## More details
 
