@@ -59,7 +59,7 @@ This will create a rating with the following settings
 
 `$(".rating").grating().val();`
 
-Properties with their default values
+### Plugin properties
 
     $.fn.grating = function(options) {
         /* Default plugin options */
@@ -97,7 +97,7 @@ Properties can be overridden when initilizing the gRating plugin
     $(".rating").grating({
       //Font awesome icon code is all that's needed to have them injected
       character: "fa-ambulance",
-      //Change the rating css color to a more appropriate example for out page design
+      //Change the rating css color to a more appropriate example for our page design
       ratingCss: {color: "#5D6D7E"}
     });
 
