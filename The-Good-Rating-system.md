@@ -4,6 +4,8 @@ It requires jQuery any version 1.6+ for the use of the prop function
 
 ## Using gRating
 
+Download the latest release from the [Github releases page](https://github.com/duindain/gRating/releases)
+
 Include the plugin
 
 `<script src="jQuery-gRating.min.js"></script>`
