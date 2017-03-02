@@ -63,12 +63,12 @@ This will create a rating with the following settings
 
 * character(function(index) {}) - Override the character generation to provide your own dynamic set of characters, passes down the current index value of the character being requested
 
-    var dynamicCount = 5;
-    $(".dynamicCharacter").grating({
-       character: function() {
-         return dynamicCount--;
-       }
-    });
+	var dynamicCount = 5;
+	$(".dynamicCharacter").grating({
+	   character: function() {
+		 return dynamicCount--;
+	   }
+	});
 
 ### Plugin properties
 
